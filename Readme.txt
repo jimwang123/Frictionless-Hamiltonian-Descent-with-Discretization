@@ -1,0 +1,1 @@
+This repository hosts the code to reproduce the paper "Frictionless Hamiltonian Descent with Discretization and Parallel Optimization" by Heng Zhu and Jun-Kun Wang.
